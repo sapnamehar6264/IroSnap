@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>IroSnap</title>
+
+  <!-- Google Fonts (example: Luckiest Guy and Poppins) -->
+  <link href="https://fonts.googleapis.com/css2?family=Luckiest+Guy&family=Poppins&display=swap" rel="stylesheet">
+
+  <!-- link for icon -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <!-- Link to your CSS file -->
+  <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+<nav class="navbar">
+    <div class="logo"> IroSnap </div>
+    <ul class="nav-links">
+        <li><i class="fa-solid fa-download"></i></li>
+        <li><i class="fa-solid fa-share-nodes"></i></li>
+    </ul>
+</nav>
+
+<section class="controls">
+<div class="controls-top">
+  <!-- LEFT: Color Harmony & Color Mode -->
+  <div class="controls-left">
+    <div class="dropdown-group">
+      <label for="harmony">Color Harmony</label>
+      <select id="harmony">
+        <option>Analogous</option>
+        <option>Complementary</option>
+        <option>Triadic</option>
+        <option>Monochromatic</option>
+      </select>
+    </div>
+
+    <div class="dropdown-group">
+      <label for="mode">Color Mode</label>
+      <select id="mode">
+        <option>RGB</option>
+        <option>HEX</option>
+        <option>HSL</option>
+      </select>
+    </div>
+  </div>
+
+  <div class="top-color-boxes">
+  <div class="square-box"></div>
+  <div class="square-box"></div>
+  <div class="square-box"></div>
+  <div class="square-box"></div>
+  <div class="square-box"></div>
+</div>
+
+  
+   <!-- RIGHT: Save to + user icon -->
+  <div class="controls-right">
+    <div class="dropdown-inline">
+      <label for="saveTo">Save to</label>
+      <select id="saveTo">
+        <option>My Library</option>
+        <option>Favorites</option>
+        <option>Projects</option>
+      </select>
+    </div>
+    <div class="user-icon"></div>
+  </div>
+
+</div>
+
+  <!-- CENTER: Big color wheel -->
+  <div class="controls-center">
+    <div class="color-wheel"></div>
+  </div>
+
+</section>
+
+  <div class="color-palettes">
+  <div class="color-box"></div>
+  <div class="color-box"></div>
+  <div class="color-box"></div>
+  <div class="color-box"></div>
+  <div class="color-box"></div>
+  <div class="color-box"></div>
+  <div class="color-box"></div>
+  <div class="color-box"></div>
+</div>
+
+  <!-- Link of javaScript file -->
+  <script src="script.js" defer></script>
+</body>
